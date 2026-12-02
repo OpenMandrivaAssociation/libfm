@@ -23,11 +23,11 @@
 Summary:	GIO-based library for file manager-like programs
 Name:		libfm
 Version:	1.4.1
-Release:	2
+Release:	3
 Source0:	https://github.com/lxde/libfm/archive/%{?snapshot:%{commit}}%{!?snapshot:%{version}}/%{name}-%{?snapshot:%{commit}}%{!?snapshot:%{version}}.tar.gz
 License:	GPLv2
 Group:		File tools
-Url:		https://pcmanfm.sourceforge.net/
+Url:		https://github.com/lxde/libfm
 Patch0:		libfm-0.1.5-set-cutomization.patch
 BuildRequires:	autoconf
 BuildRequires:	automake
